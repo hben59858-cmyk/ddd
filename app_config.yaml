@@ -1,3 +1,0 @@
-# Read at build time. 0 disables mid-roll ads (or pass -PmidrollMinutes=0).
-ads:
-  midroll_minutes: 8
